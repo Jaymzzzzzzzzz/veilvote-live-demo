@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VeilVote - Private Voting on Aleo</title>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    button {
+      padding: 12px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #6366f1;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>VeilVote</h1>
+<p>Privacy-Preserving Voting on Aleo</p>
+
+<div class="card">
+  <h3>About</h3>
+  <p>
+    VeilVote is a zero-knowledge voting system built on Aleo.
+    Votes are confidential, verifiable, and enforced with one-person-one-vote logic.
+  </p>
+</div>
+
+<div class="card">
+  <h3>Simulated Voting Demo</h3>
+  <button onclick="vote(1)">Vote Candidate 1</button>
+  <button onclick="vote(2)">Vote Candidate 2</button>
+  <p id="result"></p>
+</div>
+
+<div class="card">
+  <h3>How It Works</h3>
+  <p>
+    Votes are processed as private state transitions using Aleo’s zero-knowledge smart contracts.
+    This demo simulates frontend interaction.
+  </p>
+</div>
+
+<script>
+  function vote(candidate) {
+    document.getElementById("result").innerText =
+      "Private vote submitted for Candidate " + candidate +
+      ". (Simulated frontend interaction)";
+  }
+</script>
+
+</body>
+</html>
